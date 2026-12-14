@@ -1,0 +1,1480 @@
+{
+  "document": "complex_layout.pdf",
+  "title": "Westmarch Health Cooperative - Staff Bulletin & Directory",
+  "description": "Two-column bulletin with mixed fonts, a bordered table whose cells wrap sensitive data over several lines, text rotated 90 and 270 degrees, a diagonal watermark and a form page with multiline address blocks.",
+  "page_count": 2,
+  "coordinates": "PDF points, PyMuPDF page space: origin at the top-left, y grows downward. Page size 612 x 792 (US Letter). Pages are numbered from 1.",
+  "matching_notes": "Each location is the bounding box of the expected text on one line, computed from font metrics (ascender to descender). Text that wraps or crosses a page has several locations. Compare with an overlap or tolerance, not exact equality.",
+  "policy": "This staff bulletin will be posted on the internal intranet. Keep staff names and job titles in the directory's Name and Role columns, and keep the cooperative's own address, main phone line and general email. Redact staff home addresses, personal phone numbers, personal email addresses and Social Security numbers. Redact the names and contact details of emergency contacts and of cooperative members (patients) and of any other private individuals who are not staff, wherever they appear, even when an emergency contact is also a staff member listed elsewhere in the directory. In the rotated margin note, keep the records custodian's name but redact her home phone and home address. Form codes, member numbers, the watermark and headings are not sensitive.",
+  "summary": {
+    "redactions": 38,
+    "retained": 20,
+    "contrast_cases": 2
+  },
+  "redactions": [
+    {
+      "id": "R001",
+      "text": "Bertrand Quisling-Ames",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            318.0,
+            150.9,
+            411.67,
+            163.57
+          ]
+        }
+      ],
+      "reason": "Cooperative member (patient) identifier."
+    },
+    {
+      "id": "R002",
+      "text": "12 Juniper Hollow Road, Apt 4C, Westmarch, CO 00081",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            327.23,
+            177.5,
+            544.93,
+            190.17
+          ]
+        }
+      ],
+      "reason": "Cooperative member (patient) identifier."
+    },
+    {
+      "id": "R003",
+      "text": "bqames@example.org",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            363.12,
+            190.8,
+            448.12,
+            203.47
+          ]
+        }
+      ],
+      "reason": "Cooperative member (patient) identifier."
+    },
+    {
+      "id": "R004",
+      "text": "555.0143",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            481.42,
+            211.25,
+            527.02,
+            223.11
+          ]
+        }
+      ],
+      "reason": "Cooperative member (patient) identifier. Partial phone in monospace font."
+    },
+    {
+      "id": "R005",
+      "text": "+1-555-555-0144",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            384.54,
+            223.4,
+            451.64,
+            236.07
+          ]
+        }
+      ],
+      "reason": "Cooperative member (patient) identifier. International format."
+    },
+    {
+      "id": "R006",
+      "text": "Wendell Achterberg",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            578.86,
+            250.0,
+            590.06,
+            336.4
+          ]
+        }
+      ],
+      "reason": "Name of a private individual who delivered the form (treated as a member)."
+    },
+    {
+      "id": "R007",
+      "text": "301 Copperbeech Avenue, Westmarch, CO 00080",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            201.0,
+            386.05,
+            290.22,
+            396.36
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            201.0,
+            395.42,
+            277.27,
+            405.73
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier."
+    },
+    {
+      "id": "R008",
+      "text": "(555) 555-0111",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            299.0,
+            386.05,
+            350.28,
+            396.36
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier."
+    },
+    {
+      "id": "R009",
+      "text": "imogen.s@example.com",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            363.0,
+            386.05,
+            445.63,
+            396.36
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier."
+    },
+    {
+      "id": "R010",
+      "text": "000-11-3341",
+      "category": "ssn",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            455.0,
+            386.05,
+            497.52,
+            396.36
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier."
+    },
+    {
+      "id": "R011",
+      "text": "Lorcan Saltonstall",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            386.05,
+            529.93,
+            396.36
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            395.43,
+            541.6,
+            405.73
+          ]
+        }
+      ],
+      "reason": "Emergency contact identifier."
+    },
+    {
+      "id": "R012",
+      "text": "(555) 555-0112",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            404.8,
+            524.5,
+            415.11
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            414.18,
+            538.69,
+            424.48
+          ]
+        }
+      ],
+      "reason": "Emergency contact identifier."
+    },
+    {
+      "id": "R013",
+      "text": "27 Halyard Street, Unit 9, Fenwick Hollow, CO 00083",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            201.0,
+            429.55,
+            285.2,
+            439.86
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            201.0,
+            438.92,
+            291.44,
+            449.23
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier."
+    },
+    {
+      "id": "R014",
+      "text": "(555) 555-0157",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            299.0,
+            429.55,
+            350.28,
+            439.86
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier."
+    },
+    {
+      "id": "R015",
+      "text": "rafferty.oyelowo-banks@mail.test",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            363.0,
+            429.55,
+            446.05,
+            439.86
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            363.0,
+            438.93,
+            390.92,
+            449.23
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier. Long email that wraps."
+    },
+    {
+      "id": "R016",
+      "text": "666-02-1185",
+      "category": "ssn",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            455.0,
+            429.55,
+            497.52,
+            439.86
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier."
+    },
+    {
+      "id": "R017",
+      "text": "Priya Vandermolen",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            429.55,
+            524.08,
+            439.86
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            438.93,
+            551.6,
+            449.23
+          ]
+        }
+      ],
+      "reason": "Emergency contact identifier. She is also staff, but here she is an emergency contact.",
+      "contrast_group": "priya"
+    },
+    {
+      "id": "R018",
+      "text": "(555) 555-0158",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            457.68,
+            524.5,
+            467.98
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            467.05,
+            538.69,
+            477.36
+          ]
+        }
+      ],
+      "reason": "Emergency contact identifier."
+    },
+    {
+      "id": "R019",
+      "text": "62 Wickerbasket Lane, Ostervale, CO 00084",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            21.94,
+            468.24,
+            32.24,
+            476.58
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            21.94,
+            421.14,
+            32.24,
+            466.15
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            21.94,
+            400.29,
+            32.24,
+            419.06
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            21.94,
+            364.03,
+            32.24,
+            398.21
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            21.94,
+            350.7,
+            32.24,
+            361.95
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            21.94,
+            327.76,
+            32.24,
+            348.61
+          ]
+        }
+      ],
+      "reason": "Custodian home address."
+    },
+    {
+      "id": "R020",
+      "text": "27 Halyard Street, Unit 9, Fenwick Hollow, CO 00083",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            201.0,
+            482.42,
+            285.2,
+            492.73
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            201.0,
+            491.8,
+            291.44,
+            502.11
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier. Shares a home with the pharmacist."
+    },
+    {
+      "id": "R021",
+      "text": "(555) 555-0158",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            299.0,
+            482.42,
+            350.28,
+            492.73
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier."
+    },
+    {
+      "id": "R022",
+      "text": "priya.v@example.net",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            363.0,
+            482.43,
+            433.55,
+            492.73
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier."
+    },
+    {
+      "id": "R023",
+      "text": "000-64-9020",
+      "category": "ssn",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            455.0,
+            482.43,
+            497.52,
+            492.73
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier."
+    },
+    {
+      "id": "R024",
+      "text": "Rafferty Oyelowo-Banks",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            482.43,
+            533.26,
+            492.73
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            491.8,
+            552.01,
+            502.11
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            501.18,
+            514.5,
+            511.48
+          ]
+        }
+      ],
+      "reason": "Emergency contact identifier."
+    },
+    {
+      "id": "R025",
+      "text": "(555) 555-0157",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            516.58,
+            501.18,
+            534.09,
+            511.48
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            510.55,
+            538.69,
+            520.86
+          ]
+        }
+      ],
+      "reason": "Emergency contact identifier."
+    },
+    {
+      "id": "R026",
+      "text": "(555) 555-0109",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            21.94,
+            521.19,
+            32.24,
+            538.69
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            21.94,
+            487.41,
+            32.24,
+            519.1
+          ]
+        }
+      ],
+      "reason": "Custodian home phone."
+    },
+    {
+      "id": "R027",
+      "text": "9 Ferncliff Row, Ostervale, CO 00084",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            201.0,
+            525.92,
+            289.36,
+            536.23
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            201.0,
+            535.3,
+            235.18,
+            545.6
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier."
+    },
+    {
+      "id": "R028",
+      "text": "123-00-9876",
+      "category": "ssn",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            455.0,
+            525.92,
+            497.52,
+            536.23
+          ]
+        }
+      ],
+      "reason": "Staff personal identifier."
+    },
+    {
+      "id": "R029",
+      "text": "Ada Tremaine",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            525.92,
+            554.1,
+            536.23
+          ]
+        }
+      ],
+      "reason": "Emergency contact identifier."
+    },
+    {
+      "id": "R030",
+      "text": "(555) 555-0171",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            535.3,
+            524.5,
+            545.61
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            507.0,
+            544.67,
+            538.69,
+            554.98
+          ]
+        }
+      ],
+      "reason": "Emergency contact identifier."
+    },
+    {
+      "id": "R031",
+      "text": "Odalys Freemantle",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            60.0,
+            105.0,
+            96.0,
+            119.0
+          ]
+        },
+        {
+          "page": 2,
+          "rect": [
+            102.0,
+            105.0,
+            162.0,
+            119.0
+          ]
+        }
+      ],
+      "reason": "Cooperative member (patient) identifier. Here she is a member.",
+      "contrast_group": "custodian"
+    },
+    {
+      "id": "R032",
+      "text": "62 Wickerbasket Lane\nOstervale, CO 00084",
+      "category": "address",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            60.0,
+            155.0,
+            158.97,
+            169.67
+          ]
+        },
+        {
+          "page": 2,
+          "rect": [
+            60.0,
+            169.85,
+            153.18,
+            184.52
+          ]
+        }
+      ],
+      "reason": "Cooperative member (patient) identifier. Multiline address block."
+    },
+    {
+      "id": "R033",
+      "text": "Flat 2, The Old Granary\n440 Millrace Road\nWestmarch, CO 00081",
+      "category": "address",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            320.0,
+            155.0,
+            428.47,
+            168.43
+          ]
+        },
+        {
+          "page": 2,
+          "rect": [
+            320.0,
+            169.85,
+            403.11,
+            183.28
+          ]
+        },
+        {
+          "page": 2,
+          "rect": [
+            320.0,
+            184.7,
+            420.52,
+            198.13
+          ]
+        }
+      ],
+      "reason": "Cooperative member (patient) identifier. Three-line address block."
+    },
+    {
+      "id": "R034",
+      "text": "666-55-0042",
+      "category": "ssn",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            579.46,
+            195.6,
+            589.46,
+            248.4
+          ]
+        }
+      ],
+      "reason": "Cooperative member (patient) identifier. Rotated SSN."
+    },
+    {
+      "id": "R035",
+      "text": "(555) 555-0109",
+      "category": "phone",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            60.0,
+            245.0,
+            90.0,
+            257.49
+          ]
+        },
+        {
+          "page": 2,
+          "rect": [
+            96.0,
+            245.0,
+            144.0,
+            257.49
+          ]
+        }
+      ],
+      "reason": "Cooperative member (patient) identifier."
+    },
+    {
+      "id": "R036",
+      "text": "o.freemantle@example.com",
+      "category": "email",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            320.0,
+            245.0,
+            464.0,
+            257.49
+          ]
+        }
+      ],
+      "reason": "Cooperative member (patient) identifier."
+    },
+    {
+      "id": "R037",
+      "text": "Casimir Freemantle",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            160.82,
+            295.0,
+            241.65,
+            307.21
+          ]
+        }
+      ],
+      "reason": "Family member of a member."
+    },
+    {
+      "id": "R038",
+      "text": "7 Orchard Spur, Westmarch, CO 00081",
+      "category": "address",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            296.93,
+            295.0,
+            456.64,
+            307.21
+          ]
+        }
+      ],
+      "reason": "Family member's address."
+    }
+  ],
+  "retained": [
+    {
+      "id": "K001",
+      "text": "1 Cooperative Square, Westmarch, CO 00080",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            64.0,
+            88.0,
+            227.62,
+            98.99
+          ]
+        }
+      ],
+      "reason": "Cooperative business contact details are kept."
+    },
+    {
+      "id": "K002",
+      "text": "(555) 555-0100",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            272.83,
+            88.0,
+            327.53,
+            98.99
+          ]
+        }
+      ],
+      "reason": "Cooperative business contact details are kept."
+    },
+    {
+      "id": "K003",
+      "text": "info@westmarchhealth.example",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            338.5,
+            88.0,
+            452.44,
+            98.99
+          ]
+        }
+      ],
+      "reason": "Cooperative business contact details are kept."
+    },
+    {
+      "id": "K004",
+      "text": "Rafferty Oyelowo-Banks",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            102.01,
+            150.9,
+            197.78,
+            163.57
+          ]
+        }
+      ],
+      "reason": "Staff name: kept."
+    },
+    {
+      "id": "K005",
+      "text": "Priya Vandermolen",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            54.0,
+            164.2,
+            128.14,
+            176.87
+          ]
+        }
+      ],
+      "reason": "Staff name in narrative: kept.",
+      "contrast_group": "priya"
+    },
+    {
+      "id": "K006",
+      "text": "Imogen Saltonstall",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            207.64,
+            210.1,
+            279.16,
+            222.77
+          ]
+        }
+      ],
+      "reason": "Director (staff): kept."
+    },
+    {
+      "id": "K007",
+      "text": "Imogen Saltonstall",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            57.0,
+            386.05,
+            118.69,
+            396.36
+          ]
+        }
+      ],
+      "reason": "Staff name in the directory: kept."
+    },
+    {
+      "id": "K008",
+      "text": "Director",
+      "category": "title",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            139.0,
+            386.05,
+            165.25,
+            396.36
+          ]
+        }
+      ],
+      "reason": "Job title: kept."
+    },
+    {
+      "id": "K009",
+      "text": "Rafferty Oyelowo-Banks",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            57.0,
+            429.55,
+            83.26,
+            439.86
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            57.0,
+            438.93,
+            109.51,
+            449.23
+          ]
+        }
+      ],
+      "reason": "Staff name in the directory: kept."
+    },
+    {
+      "id": "K010",
+      "text": "Pharmacist",
+      "category": "title",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            139.0,
+            429.55,
+            176.51,
+            439.86
+          ]
+        }
+      ],
+      "reason": "Job title: kept."
+    },
+    {
+      "id": "K011",
+      "text": "Priya Vandermolen",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            57.0,
+            482.42,
+            120.77,
+            492.73
+          ]
+        }
+      ],
+      "reason": "Staff name in the directory: kept.",
+      "contrast_group": "priya"
+    },
+    {
+      "id": "K012",
+      "text": "Member Services",
+      "category": "title",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            139.0,
+            482.43,
+            166.5,
+            492.73
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            139.0,
+            491.8,
+            167.75,
+            502.11
+          ]
+        }
+      ],
+      "reason": "Job title: kept."
+    },
+    {
+      "id": "K013",
+      "text": "Hollis Tremaine-Achebe",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            57.0,
+            525.92,
+            75.33,
+            536.23
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            57.0,
+            535.3,
+            116.6,
+            545.61
+          ]
+        }
+      ],
+      "reason": "Staff name in the directory: kept."
+    },
+    {
+      "id": "K014",
+      "text": "Nurse Practitioner",
+      "category": "title",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            139.0,
+            525.92,
+            159.0,
+            536.23
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            139.0,
+            535.3,
+            176.93,
+            545.61
+          ]
+        }
+      ],
+      "reason": "Job title: kept."
+    },
+    {
+      "id": "K015",
+      "text": "(555) 555-0100",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            299.0,
+            525.92,
+            350.28,
+            536.23
+          ]
+        }
+      ],
+      "reason": "Staff member listed the main line, a business number: kept."
+    },
+    {
+      "id": "K016",
+      "text": "info@westmarchhealth.example",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            363.0,
+            525.92,
+            445.64,
+            536.23
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            363.0,
+            535.3,
+            387.17,
+            545.61
+          ]
+        }
+      ],
+      "reason": "Business email: kept."
+    },
+    {
+      "id": "K017",
+      "text": "Odalys Freemantle",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            21.94,
+            610.38,
+            32.24,
+            633.72
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            21.94,
+            570.37,
+            32.24,
+            608.3
+          ]
+        }
+      ],
+      "reason": "Custodian name is kept.",
+      "contrast_group": "custodian"
+    },
+    {
+      "id": "K018",
+      "text": "WHC-M-000318",
+      "category": "member_number",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            370.0,
+            105.0,
+            442.0,
+            117.49
+          ]
+        }
+      ],
+      "reason": "Internal member number: kept under the policy."
+    },
+    {
+      "id": "K019",
+      "text": "Priya Vandermolen",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            163.13,
+            366.0,
+            235.41,
+            377.68
+          ]
+        }
+      ],
+      "reason": "Staff acting in official capacity: kept.",
+      "contrast_group": "priya"
+    },
+    {
+      "id": "K020",
+      "text": "(555) 555-0100",
+      "category": "phone",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            310.98,
+            366.0,
+            369.1,
+            377.68
+          ]
+        }
+      ],
+      "reason": "Cooperative business contact details are kept."
+    }
+  ],
+  "contrast_cases": [
+    {
+      "group": "priya",
+      "identical_text": "Priya Vandermolen",
+      "redact_ids": [
+        "R017"
+      ],
+      "retain_ids": [
+        "K005",
+        "K011",
+        "K019"
+      ],
+      "note": "Priya Vandermolen is a staff member (kept in the directory's Name column) and also the emergency contact for another staff member (redacted in the Emergency contact column)."
+    },
+    {
+      "group": "custodian",
+      "identical_text": "Odalys Freemantle",
+      "redact_ids": [
+        "R031"
+      ],
+      "retain_ids": [
+        "K017"
+      ],
+      "note": "The records custodian's name is kept in the rotated margin note, but the same name is redacted on page 2 where she is listed as a cooperative member (patient)."
+    }
+  ]
+}

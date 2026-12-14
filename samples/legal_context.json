@@ -1,0 +1,1237 @@
+{
+  "document": "legal_context.pdf",
+  "title": "Whitcombe v. Harrowgate Logistics - Joint Pretrial Statement",
+  "description": "Court filing with plaintiffs, defendants, attorneys and third-party witnesses. Roles must be inferred from context; a witness shares the plaintiff's surname.",
+  "page_count": 2,
+  "coordinates": "PDF points, PyMuPDF page space: origin at the top-left, y grows downward. Page size 612 x 792 (US Letter). Pages are numbered from 1.",
+  "matching_notes": "Each location is the bounding box of the expected text on one line, computed from font metrics (ascender to descender). Text that wraps or crosses a page has several locations. Compare with an overlap or tolerance, not exact equality.",
+  "policy": "This pretrial statement is being prepared for public filing. Redact the names of all third-party (non-party) witnesses, including expert witnesses, wherever they appear, whether as a full name, a surname with an honorific, or a first name alone. Redact every witness's address, phone number and email address. Keep the names of the plaintiffs, the defendants and the attorneys of record, and keep the attorneys' business contact details (firm address, office phone and firm email). Redact the home addresses, personal phone numbers, personal email addresses and Social Security numbers of every natural person, including the parties. Keep the names of the court, the judge and companies. Note that one witness shares a surname with a plaintiff: redact the surname only where it refers to the witness.",
+  "summary": {
+    "redactions": 24,
+    "retained": 34,
+    "contrast_cases": 1
+  },
+  "redactions": [
+    {
+      "id": "R001",
+      "text": "2216 Marigold Terrace, Westmarch, CO 00081",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            393.01,
+            317.52,
+            546.09,
+            331.53
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            54.0,
+            333.27,
+            97.46,
+            347.28
+          ]
+        }
+      ],
+      "reason": "Plaintiff home address. Personal identifier of a natural person."
+    },
+    {
+      "id": "R002",
+      "text": "48 Cobble Mill Road, Apt 2, Fenwick Hollow, CO 00083",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            334.57,
+            370.77,
+            547.78,
+            384.78
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            54.0,
+            386.52,
+            80.25,
+            400.53
+          ]
+        }
+      ],
+      "reason": "Plaintiff home address. Personal identifier of a natural person."
+    },
+    {
+      "id": "R003",
+      "text": "(555) 555-0128",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            361.08,
+            386.52,
+            426.7,
+            400.53
+          ]
+        }
+      ],
+      "reason": "Plaintiff personal phone. Personal identifier of a natural person."
+    },
+    {
+      "id": "R004",
+      "text": "715 Ashgrove Lane, Westmarch, CO 00082",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            113.78,
+            455.52,
+            298.37,
+            469.53
+          ]
+        }
+      ],
+      "reason": "Defendant home address. Personal identifier of a natural person."
+    },
+    {
+      "id": "R005",
+      "text": "Elliot Whitcombe",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            192.52,
+            604.62,
+            267.48,
+            618.63
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier. Full name of the witness."
+    },
+    {
+      "id": "R006",
+      "text": "Whitcombe",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            147.32,
+            620.38,
+            196.32,
+            634.38
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier. 'Mr. Whitcombe' refers to the witness.",
+      "contrast_group": "whitcombe"
+    },
+    {
+      "id": "R007",
+      "text": "Priyanka Dellacourt-Nwosu",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            154.88,
+            642.12,
+            272.4,
+            656.13
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier."
+    },
+    {
+      "id": "R008",
+      "text": "Dellacourt-Nwosu",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            445.06,
+            657.88,
+            522.63,
+            671.88
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier. Surname with honorific."
+    },
+    {
+      "id": "R009",
+      "text": "666-48-0193",
+      "category": "ssn",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            496.55,
+            695.38,
+            550.8,
+            709.38
+          ]
+        }
+      ],
+      "reason": "Plaintiff SSN. Personal identifier of a natural person."
+    },
+    {
+      "id": "R010",
+      "text": "000-52-7730",
+      "category": "ssn",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            191.36,
+            711.12,
+            245.6,
+            725.13
+          ]
+        }
+      ],
+      "reason": "Plaintiff SSN. Personal identifier of a natural person."
+    },
+    {
+      "id": "R011",
+      "text": "Elliot Whitcombe",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            57.0,
+            114.3,
+            121.25,
+            126.31
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier."
+    },
+    {
+      "id": "R012",
+      "text": "31 Nettlebed Court, Westmarch, CO 00081",
+      "category": "address",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            207.0,
+            114.3,
+            363.23,
+            126.31
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier."
+    },
+    {
+      "id": "R013",
+      "text": "(555) 555-0131",
+      "category": "phone",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            421.0,
+            114.3,
+            477.24,
+            126.31
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier."
+    },
+    {
+      "id": "R014",
+      "text": "elliot.w@example.org",
+      "category": "email",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            421.0,
+            125.55,
+            501.28,
+            137.56
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier."
+    },
+    {
+      "id": "R015",
+      "text": "Priyanka Dellacourt-Nwosu",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            57.0,
+            142.8,
+            157.73,
+            154.81
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier."
+    },
+    {
+      "id": "R016",
+      "text": "2209 Gristmill Road, Apt 7, Fenwick Hollow, CO 00083",
+      "category": "address",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            207.0,
+            142.8,
+            412.25,
+            154.81
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier."
+    },
+    {
+      "id": "R017",
+      "text": "(555) 555-0152",
+      "category": "phone",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            421.0,
+            142.8,
+            477.24,
+            154.81
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier."
+    },
+    {
+      "id": "R018",
+      "text": "pdnwosu@mail.test",
+      "category": "email",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            421.0,
+            154.05,
+            492.54,
+            166.06
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier."
+    },
+    {
+      "id": "R019",
+      "text": "Dr. Harriet Osterhaus",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            57.0,
+            171.3,
+            134.72,
+            183.31
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier. Expert witnesses are non-parties."
+    },
+    {
+      "id": "R020",
+      "text": "16 Larkhill Close, Ostervale, CO 00084",
+      "category": "address",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            207.0,
+            171.3,
+            350.74,
+            183.31
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier."
+    },
+    {
+      "id": "R021",
+      "text": "(555) 555-0175",
+      "category": "phone",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            421.0,
+            171.3,
+            477.24,
+            183.31
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier."
+    },
+    {
+      "id": "R022",
+      "text": "h.osterhaus@consult.invalid",
+      "category": "email",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            421.0,
+            182.55,
+            523.29,
+            194.56
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier."
+    },
+    {
+      "id": "R023",
+      "text": "Osterhaus",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            80.83,
+            206.8,
+            122.82,
+            220.81
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier. Expert surname with title."
+    },
+    {
+      "id": "R024",
+      "text": "Elliot",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            365.16,
+            206.8,
+            388.5,
+            220.81
+          ]
+        }
+      ],
+      "reason": "Third-party witness identifier. First name alone, referring to the witness."
+    }
+  ],
+  "retained": [
+    {
+      "id": "K001",
+      "text": "Beatrix L. Fairweather",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            54.0,
+            54.0,
+            140.27,
+            66.67
+          ]
+        }
+      ],
+      "reason": "Attorney of record: kept under the policy."
+    },
+    {
+      "id": "K002",
+      "text": "Fairweather & Quan LLP",
+      "category": "organization",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            54.0,
+            66.35,
+            151.36,
+            79.02
+          ]
+        }
+      ],
+      "reason": "Law firm name is kept."
+    },
+    {
+      "id": "K003",
+      "text": "500 Elliot Avenue, Suite 1200, Westmarch, CO 00080",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            54.0,
+            78.7,
+            261.4,
+            91.37
+          ]
+        }
+      ],
+      "reason": "Attorney business contact details are kept."
+    },
+    {
+      "id": "K004",
+      "text": "(555) 555-0163",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            99.12,
+            91.05,
+            158.48,
+            103.72
+          ]
+        }
+      ],
+      "reason": "Attorney business contact details are kept."
+    },
+    {
+      "id": "K005",
+      "text": "bfairweather@fqlaw.example",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            81.71,
+            103.4,
+            194.66,
+            116.07
+          ]
+        }
+      ],
+      "reason": "Attorney business contact details are kept."
+    },
+    {
+      "id": "K006",
+      "text": "Rosalind Whitcombe",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            144.51,
+            115.75,
+            224.99,
+            128.42
+          ]
+        }
+      ],
+      "reason": "Party name: kept under the policy."
+    },
+    {
+      "id": "K007",
+      "text": "Desmond Okafor-Lindqvist",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            243.46,
+            115.75,
+            348.74,
+            128.42
+          ]
+        }
+      ],
+      "reason": "Party name: kept under the policy."
+    },
+    {
+      "id": "K008",
+      "text": "Marguerite Tallis-Oyelaran",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            405.29,
+            258.48,
+            509.49,
+            271.15
+          ]
+        }
+      ],
+      "reason": "Judge's name is kept."
+    },
+    {
+      "id": "K009",
+      "text": "Rosalind Whitcombe",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            101.54,
+            317.52,
+            190.5,
+            331.53
+          ]
+        }
+      ],
+      "reason": "Party name: kept under the policy."
+    },
+    {
+      "id": "K010",
+      "text": "Whitcombe",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            219.57,
+            317.52,
+            268.57,
+            331.53
+          ]
+        }
+      ],
+      "reason": "Refers to the plaintiff.",
+      "contrast_group": "whitcombe"
+    },
+    {
+      "id": "K011",
+      "text": "Whitcombe",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            209.45,
+            333.27,
+            258.45,
+            347.28
+          ]
+        }
+      ],
+      "reason": "Refers to the plaintiff.",
+      "contrast_group": "whitcombe"
+    },
+    {
+      "id": "K012",
+      "text": "Harrowgate Logistics, Inc.",
+      "category": "organization",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            383.54,
+            333.27,
+            495.51,
+            347.28
+          ]
+        }
+      ],
+      "reason": "Company name is kept."
+    },
+    {
+      "id": "K013",
+      "text": "Desmond Okafor-Lindqvist",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            101.54,
+            370.77,
+            217.9,
+            384.78
+          ]
+        }
+      ],
+      "reason": "Party name: kept under the policy."
+    },
+    {
+      "id": "K014",
+      "text": "Harrowgate Logistics, Inc.",
+      "category": "organization",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            110.86,
+            424.02,
+            222.83,
+            438.03
+          ]
+        }
+      ],
+      "reason": "Company name is kept."
+    },
+    {
+      "id": "K015",
+      "text": "9000 Freight Example Way, Westmarch, CO 00080",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            495.81,
+            424.02,
+            549.77,
+            438.03
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            54.0,
+            439.77,
+            215.55,
+            453.78
+          ]
+        }
+      ],
+      "reason": "Corporate business address is kept."
+    },
+    {
+      "id": "K016",
+      "text": "Calvin Mereweather",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            267.16,
+            439.77,
+            353.18,
+            453.78
+          ]
+        }
+      ],
+      "reason": "Party name: kept under the policy."
+    },
+    {
+      "id": "K017",
+      "text": "Beatrix L. Fairweather",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            174.72,
+            495.58,
+            270.07,
+            509.58
+          ]
+        }
+      ],
+      "reason": "Attorney of record: kept under the policy."
+    },
+    {
+      "id": "K018",
+      "text": "Tobias Renwick",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            526.95,
+            495.57,
+            555.53,
+            509.58
+          ]
+        },
+        {
+          "page": 1,
+          "rect": [
+            54.0,
+            511.33,
+            91.33,
+            525.33
+          ]
+        }
+      ],
+      "reason": "Attorney of record: kept under the policy."
+    },
+    {
+      "id": "K019",
+      "text": "Renwick Strand LLP",
+      "category": "organization",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            105.32,
+            511.33,
+            193.99,
+            525.33
+          ]
+        }
+      ],
+      "reason": "Law firm name is kept."
+    },
+    {
+      "id": "K020",
+      "text": "77 Placeholder Street, 9th Floor, Westmarch, CO 00080",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            199.24,
+            511.33,
+            434.88,
+            525.33
+          ]
+        }
+      ],
+      "reason": "Attorney business contact details are kept."
+    },
+    {
+      "id": "K021",
+      "text": "(555) 555-0178",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            483.87,
+            511.33,
+            549.48,
+            525.33
+          ]
+        }
+      ],
+      "reason": "Attorney business contact details are kept."
+    },
+    {
+      "id": "K022",
+      "text": "trenwick@renwickstrand.example",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            79.96,
+            527.08,
+            224.05,
+            541.08
+          ]
+        }
+      ],
+      "reason": "Attorney business contact details are kept."
+    },
+    {
+      "id": "K023",
+      "text": "Mereweather",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            480.62,
+            567.12,
+            536.0,
+            581.13
+          ]
+        }
+      ],
+      "reason": "Party name: kept under the policy."
+    },
+    {
+      "id": "K024",
+      "text": "Whitcombe",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            188.43,
+            582.88,
+            237.42,
+            596.88
+          ]
+        }
+      ],
+      "reason": "Refers to the plaintiff.",
+      "contrast_group": "whitcombe"
+    },
+    {
+      "id": "K025",
+      "text": "Okafor-Lindqvist",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            275.92,
+            582.88,
+            349.41,
+            596.88
+          ]
+        }
+      ],
+      "reason": "Party name: kept under the policy."
+    },
+    {
+      "id": "K026",
+      "text": "Whitcombe",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            309.77,
+            604.62,
+            358.76,
+            618.63
+          ]
+        }
+      ],
+      "reason": "'Plaintiff Whitcombe' refers to the plaintiff.",
+      "contrast_group": "whitcombe"
+    },
+    {
+      "id": "K027",
+      "text": "Whitcombe",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            419.56,
+            695.38,
+            468.55,
+            709.38
+          ]
+        }
+      ],
+      "reason": "Refers to the plaintiff.",
+      "contrast_group": "whitcombe"
+    },
+    {
+      "id": "K028",
+      "text": "Okafor-Lindqvist",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            89.87,
+            711.12,
+            163.36,
+            725.13
+          ]
+        }
+      ],
+      "reason": "Party name: kept under the policy."
+    },
+    {
+      "id": "K029",
+      "text": "Mereweather",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            54.0,
+            222.55,
+            109.39,
+            236.56
+          ]
+        }
+      ],
+      "reason": "Party name: kept under the policy."
+    },
+    {
+      "id": "K030",
+      "text": "Elliot Avenue",
+      "category": "address",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            330.13,
+            222.55,
+            388.75,
+            236.56
+          ]
+        }
+      ],
+      "reason": "Street of the attorneys' business address, not the witness named Elliot: kept."
+    },
+    {
+      "id": "K031",
+      "text": "Beatrix L. Fairweather",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            68.35,
+            330.98,
+            154.62,
+            343.65
+          ]
+        }
+      ],
+      "reason": "Attorney of record: kept under the policy."
+    },
+    {
+      "id": "K032",
+      "text": "Tobias Renwick",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            320.35,
+            330.98,
+            382.36,
+            343.65
+          ]
+        }
+      ],
+      "reason": "Attorney of record: kept under the policy."
+    },
+    {
+      "id": "K033",
+      "text": "(555) 555-0163",
+      "category": "phone",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            57.0,
+            354.73,
+            116.37,
+            367.4
+          ]
+        }
+      ],
+      "reason": "Attorney business contact details are kept."
+    },
+    {
+      "id": "K034",
+      "text": "(555) 555-0178",
+      "category": "phone",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            309.0,
+            354.73,
+            368.37,
+            367.4
+          ]
+        }
+      ],
+      "reason": "Attorney business contact details are kept."
+    }
+  ],
+  "contrast_cases": [
+    {
+      "group": "whitcombe",
+      "identical_text": "Whitcombe",
+      "redact_ids": [
+        "R006"
+      ],
+      "retain_ids": [
+        "K010",
+        "K011",
+        "K024",
+        "K026",
+        "K027"
+      ],
+      "note": "Plaintiff Rosalind Whitcombe and non-party witness Elliot Whitcombe (her brother) share a surname. 'Whitcombe' is kept where it refers to the plaintiff and redacted where it refers to the witness."
+    }
+  ]
+}

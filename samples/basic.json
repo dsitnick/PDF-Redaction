@@ -1,0 +1,553 @@
+{
+  "document": "basic.pdf",
+  "title": "Larkspur Mutual - New Policyholder Intake Summary",
+  "description": "One-page intake summary with the five core categories: names, addresses, SSNs, emails and phone numbers, plus business contact details that must be kept.",
+  "page_count": 1,
+  "coordinates": "PDF points, PyMuPDF page space: origin at the top-left, y grows downward. Page size 612 x 792 (US Letter). Pages are numbered from 1.",
+  "matching_notes": "Each location is the bounding box of the expected text on one line, computed from font metrics (ascender to descender). Text that wraps or crosses a page has several locations. Compare with an overlap or tolerance, not exact equality.",
+  "policy": "Redact personal information about policyholders and their dependents: full names, home and mailing addresses, Social Security numbers, personal email addresses and personal phone numbers. Do not redact Larkspur Mutual's own business details (its office address, customer-service phone number and support email) or the names of Larkspur staff when they appear in their official capacity, for example as the intake agent. If a staff member is also a policyholder, redact their name where it identifies them as a policyholder and keep it where it identifies them as staff. Do not redact the blank format examples on the form.",
+  "summary": {
+    "redactions": 17,
+    "retained": 9,
+    "contrast_cases": 1
+  },
+  "redactions": [
+    {
+      "id": "R001",
+      "text": "Quentin R. Abernathy-Vale",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            106.79,
+            153.43,
+            226.29,
+            167.16
+          ]
+        }
+      ],
+      "reason": "Policyholder name."
+    },
+    {
+      "id": "R002",
+      "text": "000-14-2287",
+      "category": "ssn",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            171.26,
+            168.92,
+            227.96,
+            182.67
+          ]
+        }
+      ],
+      "reason": "Policyholder SSN."
+    },
+    {
+      "id": "R003",
+      "text": "4417 Quillfeather Lane, Apt 3B, Marrowfield, OR 00041",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            129.02,
+            184.43,
+            374.14,
+            198.16
+          ]
+        }
+      ],
+      "reason": "Policyholder home address."
+    },
+    {
+      "id": "R004",
+      "text": "P.O. Box 0921, Marrowfield, OR 00041",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            135.69,
+            199.93,
+            309.1,
+            213.66
+          ]
+        }
+      ],
+      "reason": "Policyholder mailing address."
+    },
+    {
+      "id": "R005",
+      "text": "q.abernathyvale@example.com",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            86.79,
+            215.42,
+            227.55,
+            229.17
+          ]
+        }
+      ],
+      "reason": "Policyholder personal email."
+    },
+    {
+      "id": "R006",
+      "text": "(503) 555-0142",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            120.67,
+            230.93,
+            189.04,
+            244.66
+          ]
+        }
+      ],
+      "reason": "Policyholder personal phone."
+    },
+    {
+      "id": "R007",
+      "text": "503-555-0187",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            91.78,
+            246.42,
+            154.04,
+            260.17
+          ]
+        }
+      ],
+      "reason": "Policyholder personal phone, different format."
+    },
+    {
+      "id": "R008",
+      "text": "Ines Abernathy-Vale",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            87.34,
+            289.52,
+            177.94,
+            303.27
+          ]
+        }
+      ],
+      "reason": "Dependent name."
+    },
+    {
+      "id": "R009",
+      "text": "666-71-4409",
+      "category": "ssn",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            334.1,
+            289.52,
+            390.8,
+            303.27
+          ]
+        }
+      ],
+      "reason": "Dependent SSN."
+    },
+    {
+      "id": "R010",
+      "text": "Morgan Hale",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            106.79,
+            335.62,
+            164.03,
+            349.36
+          ]
+        }
+      ],
+      "reason": "Policyholder name (also a Larkspur employee).",
+      "contrast_group": "morgan-hale"
+    },
+    {
+      "id": "R011",
+      "text": "123-00-4567",
+      "category": "ssn",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            171.26,
+            351.12,
+            227.96,
+            364.87
+          ]
+        }
+      ],
+      "reason": "Policyholder SSN (group 00, never issued)."
+    },
+    {
+      "id": "R012",
+      "text": "88 Tinderbox Road, Hollowmere, VT 00052",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            129.02,
+            366.62,
+            321.32,
+            380.36
+          ]
+        }
+      ],
+      "reason": "Policyholder home address."
+    },
+    {
+      "id": "R013",
+      "text": "morgan.hale.home@example.net",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            86.79,
+            382.12,
+            234.78,
+            395.87
+          ]
+        }
+      ],
+      "reason": "Policyholder personal email."
+    },
+    {
+      "id": "R014",
+      "text": "802.555.0119",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            90.67,
+            397.62,
+            151.83,
+            411.37
+          ]
+        }
+      ],
+      "reason": "Policyholder personal phone, dotted format."
+    },
+    {
+      "id": "R015",
+      "text": "Abernathy-Vale",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            190.15,
+            440.73,
+            259.07,
+            454.47
+          ]
+        }
+      ],
+      "reason": "Policyholder surname in narrative."
+    },
+    {
+      "id": "R016",
+      "text": "ines.av@example.org",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            54.0,
+            455.23,
+            150.85,
+            468.97
+          ]
+        }
+      ],
+      "reason": "Dependent personal email."
+    },
+    {
+      "id": "R017",
+      "text": "+1 503 555 0163",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            434.88,
+            455.23,
+            510.22,
+            468.96
+          ]
+        }
+      ],
+      "reason": "Policyholder personal work line, international format."
+    }
+  ],
+  "retained": [
+    {
+      "id": "K001",
+      "text": "1200 Example Plaza, Suite 400, Brightwater, CA 00090",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            54.0,
+            103.5,
+            262.83,
+            115.18
+          ]
+        }
+      ],
+      "reason": "Larkspur Mutual business contact details are kept."
+    },
+    {
+      "id": "K002",
+      "text": "(800) 555-0100",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            342.97,
+            103.5,
+            401.09,
+            115.18
+          ]
+        }
+      ],
+      "reason": "Larkspur Mutual business contact details are kept."
+    },
+    {
+      "id": "K003",
+      "text": "support@larkspur.example",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            412.75,
+            103.5,
+            514.44,
+            115.18
+          ]
+        }
+      ],
+      "reason": "Larkspur Mutual business contact details are kept."
+    },
+    {
+      "id": "K004",
+      "text": "(800) 555-0100",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            345.79,
+            469.73,
+            414.16,
+            483.46
+          ]
+        }
+      ],
+      "reason": "Larkspur Mutual business contact details are kept."
+    },
+    {
+      "id": "K005",
+      "text": "support@larkspur.example",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            428.61,
+            469.73,
+            548.24,
+            483.47
+          ]
+        }
+      ],
+      "reason": "Larkspur Mutual business contact details are kept."
+    },
+    {
+      "id": "K006",
+      "text": "XXX-XX-XXXX",
+      "category": "placeholder",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            118.8,
+            513.83,
+            178.2,
+            525.07
+          ]
+        }
+      ],
+      "reason": "Format example, not an identifier."
+    },
+    {
+      "id": "K007",
+      "text": "(XXX) XXX-XXXX",
+      "category": "placeholder",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            275.4,
+            513.83,
+            351.0,
+            525.07
+          ]
+        }
+      ],
+      "reason": "Format example, not an identifier."
+    },
+    {
+      "id": "K008",
+      "text": "Morgan Hale",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            112.01,
+            548.88,
+            163.53,
+            561.24
+          ]
+        }
+      ],
+      "reason": "Larkspur staff acting in an official capacity are kept.",
+      "contrast_group": "morgan-hale"
+    },
+    {
+      "id": "K009",
+      "text": "(800) 555-0100",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            371.11,
+            548.88,
+            432.64,
+            561.24
+          ]
+        }
+      ],
+      "reason": "Larkspur Mutual business contact details are kept."
+    }
+  ],
+  "contrast_cases": [
+    {
+      "group": "morgan-hale",
+      "identical_text": "Morgan Hale",
+      "redact_ids": [
+        "R010"
+      ],
+      "retain_ids": [
+        "K008"
+      ],
+      "note": "Morgan Hale is a Larkspur employee who is also a policyholder. The name is redacted in the policyholder record and kept where it names the intake agent."
+    }
+  ]
+}

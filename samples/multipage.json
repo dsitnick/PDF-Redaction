@@ -1,0 +1,1186 @@
+{
+  "document": "multipage.pdf",
+  "title": "Quillon Ridge Manufacturing - Workplace Investigation Report",
+  "description": "Five-page HR investigation report. Entities recur across pages under full names, surnames, first names and role labels, and one SSN and one phone number repeat on different pages.",
+  "page_count": 5,
+  "coordinates": "PDF points, PyMuPDF page space: origin at the top-left, y grows downward. Page size 612 x 792 (US Letter). Pages are numbered from 1.",
+  "matching_notes": "Each location is the bounding box of the expected text on one line, computed from font metrics (ascender to descender). Text that wraps or crosses a page has several locations. Compare with an overlap or tolerance, not exact equality.",
+  "policy": "This investigation report will be shared with the respondent and the respondent's union representative. Redact the names of the complainant and of every witness wherever they appear, including surnames with honorifics and first names used alone, together with their employee IDs, phone numbers, email addresses and home addresses. Keep the name of the respondent and the name and business contact details of the investigator. Redact every Social Security number and every home address, whoever they belong to. Keep the company's name, its headquarters address, and its HR hotline and intake email. Role labels such as 'the Complainant' and pronouns are not identifiers and are kept. The complainant and the investigator share the first name Taylor: redact it only where it refers to the complainant.",
+  "summary": {
+    "redactions": 37,
+    "retained": 20,
+    "contrast_cases": 1
+  },
+  "redactions": [
+    {
+      "id": "R001",
+      "text": "Taylor Brennagh",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            177.0,
+            167.1,
+            243.53,
+            179.47
+          ]
+        }
+      ],
+      "reason": "Complainant identifier."
+    },
+    {
+      "id": "R002",
+      "text": "QR-40417",
+      "category": "employee_id",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            260.03,
+            167.1,
+            301.55,
+            179.47
+          ]
+        }
+      ],
+      "reason": "Complainant identifier."
+    },
+    {
+      "id": "R003",
+      "text": "(555) 555-0124",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            367.0,
+            167.1,
+            428.53,
+            179.47
+          ]
+        }
+      ],
+      "reason": "Complainant identifier."
+    },
+    {
+      "id": "R004",
+      "text": "taylor.brennagh@example.com",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            367.0,
+            178.35,
+            492.18,
+            190.72
+          ]
+        }
+      ],
+      "reason": "Complainant identifier."
+    },
+    {
+      "id": "R005",
+      "text": "Lucinda Marchetti-Ross",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            177.0,
+            212.85,
+            271.53,
+            225.22
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R006",
+      "text": "QR-41189",
+      "category": "employee_id",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            288.03,
+            212.85,
+            329.55,
+            225.22
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R007",
+      "text": "lmross@example.net",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            367.0,
+            212.85,
+            451.65,
+            225.22
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R008",
+      "text": "Ambrose Kettleby",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            177.0,
+            230.1,
+            248.03,
+            242.47
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R009",
+      "text": "QR-38851",
+      "category": "employee_id",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            264.53,
+            230.1,
+            306.05,
+            242.47
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R010",
+      "text": "(555) 555-0166",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            367.0,
+            230.1,
+            428.53,
+            242.47
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R011",
+      "text": "Taylor Brennagh",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            158.99,
+            302.45,
+            230.43,
+            316.46
+          ]
+        }
+      ],
+      "reason": "Complainant identifier."
+    },
+    {
+      "id": "R012",
+      "text": "Brennagh",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            72.67,
+            424.7,
+            113.49,
+            438.71
+          ]
+        }
+      ],
+      "reason": "Complainant identifier. Surname with honorific."
+    },
+    {
+      "id": "R013",
+      "text": "19 Saltmarsh Row, Eddington Vale, ME 00031",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            314.42,
+            424.7,
+            513.33,
+            438.71
+          ]
+        }
+      ],
+      "reason": "Complainant identifier. Home address."
+    },
+    {
+      "id": "R014",
+      "text": "(555) 555-0124",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            251.41,
+            440.45,
+            317.02,
+            454.46
+          ]
+        }
+      ],
+      "reason": "Complainant identifier. Repeats the number from section 1."
+    },
+    {
+      "id": "R015",
+      "text": "666-29-8841",
+      "category": "ssn",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            483.88,
+            462.2,
+            538.12,
+            476.21
+          ]
+        }
+      ],
+      "reason": "Respondent SSN: all SSNs are redacted, whoever they belong to."
+    },
+    {
+      "id": "R016",
+      "text": "Brennagh",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            72.67,
+            199.7,
+            113.49,
+            213.71
+          ]
+        }
+      ],
+      "reason": "Complainant identifier."
+    },
+    {
+      "id": "R017",
+      "text": "Ambrose Kettleby",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            173.86,
+            252.95,
+            251.14,
+            266.96
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R018",
+      "text": "Taylor",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            402.69,
+            252.95,
+            430.69,
+            266.96
+          ]
+        }
+      ],
+      "reason": "Complainant identifier. First name alone; the email is addressed to the complainant.",
+      "contrast_group": "taylor"
+    },
+    {
+      "id": "R019",
+      "text": "Lucinda Marchetti-Ross",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            257.9,
+            268.7,
+            359.68,
+            282.71
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R020",
+      "text": "Lucinda Marchetti-Ross",
+      "category": "name",
+      "pages": [
+        3
+      ],
+      "locations": [
+        {
+          "page": 3,
+          "rect": [
+            103.29,
+            73.6,
+            205.06,
+            87.61
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R021",
+      "text": "QR-41189",
+      "category": "employee_id",
+      "pages": [
+        3
+      ],
+      "locations": [
+        {
+          "page": 3,
+          "rect": [
+            211.19,
+            73.6,
+            255.52,
+            87.61
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R022",
+      "text": "Marchetti-Ross",
+      "category": "name",
+      "pages": [
+        3
+      ],
+      "locations": [
+        {
+          "page": 3,
+          "rect": [
+            54.0,
+            89.35,
+            118.74,
+            103.36
+          ]
+        }
+      ],
+      "reason": "Witness identifier. Surname with honorific."
+    },
+    {
+      "id": "R023",
+      "text": "Taylor",
+      "category": "name",
+      "pages": [
+        3
+      ],
+      "locations": [
+        {
+          "page": 3,
+          "rect": [
+            180.77,
+            89.35,
+            208.76,
+            103.36
+          ]
+        }
+      ],
+      "reason": "Complainant identifier. First name alone, referring to the complainant.",
+      "contrast_group": "taylor"
+    },
+    {
+      "id": "R024",
+      "text": "lmross@example.net",
+      "category": "email",
+      "pages": [
+        3
+      ],
+      "locations": [
+        {
+          "page": 3,
+          "rect": [
+            174.13,
+            105.1,
+            262.83,
+            119.11
+          ]
+        }
+      ],
+      "reason": "Witness identifier. Repeats from section 1."
+    },
+    {
+      "id": "R025",
+      "text": "Ambrose Kettleby",
+      "category": "name",
+      "pages": [
+        3
+      ],
+      "locations": [
+        {
+          "page": 3,
+          "rect": [
+            102.71,
+            126.85,
+            179.99,
+            140.86
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R026",
+      "text": "Kettleby",
+      "category": "name",
+      "pages": [
+        3
+      ],
+      "locations": [
+        {
+          "page": 3,
+          "rect": [
+            391.42,
+            126.85,
+            427.58,
+            140.86
+          ]
+        }
+      ],
+      "reason": "Witness identifier. Surname with honorific."
+    },
+    {
+      "id": "R027",
+      "text": "Kettleby",
+      "category": "name",
+      "pages": [
+        3
+      ],
+      "locations": [
+        {
+          "page": 3,
+          "rect": [
+            134.48,
+            164.35,
+            170.64,
+            178.36
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R028",
+      "text": "(555) 555-0166",
+      "category": "phone",
+      "pages": [
+        3
+      ],
+      "locations": [
+        {
+          "page": 3,
+          "rect": [
+            228.3,
+            180.1,
+            293.91,
+            194.11
+          ]
+        }
+      ],
+      "reason": "Witness identifier. Repeats from section 1."
+    },
+    {
+      "id": "R029",
+      "text": "Ambrose",
+      "category": "name",
+      "pages": [
+        3
+      ],
+      "locations": [
+        {
+          "page": 3,
+          "rect": [
+            144.6,
+            201.85,
+            183.1,
+            215.86
+          ]
+        }
+      ],
+      "reason": "Witness identifier. First name alone, in quoted notes."
+    },
+    {
+      "id": "R030",
+      "text": "Taylor Brennagh",
+      "category": "name",
+      "pages": [
+        5
+      ],
+      "locations": [
+        {
+          "page": 5,
+          "rect": [
+            57.0,
+            117.6,
+            123.53,
+            129.97
+          ]
+        }
+      ],
+      "reason": "Complainant identifier."
+    },
+    {
+      "id": "R031",
+      "text": "000-37-5108",
+      "category": "ssn",
+      "pages": [
+        5
+      ],
+      "locations": [
+        {
+          "page": 5,
+          "rect": [
+            227.0,
+            117.6,
+            278.03,
+            129.97
+          ]
+        }
+      ],
+      "reason": "Complainant identifier. SSN."
+    },
+    {
+      "id": "R032",
+      "text": "19 Saltmarsh Row, Eddington Vale, ME 00031",
+      "category": "address",
+      "pages": [
+        5
+      ],
+      "locations": [
+        {
+          "page": 5,
+          "rect": [
+            337.0,
+            117.6,
+            522.59,
+            129.97
+          ]
+        }
+      ],
+      "reason": "Complainant identifier. Repeats from section 2."
+    },
+    {
+      "id": "R033",
+      "text": "666-29-8841",
+      "category": "ssn",
+      "pages": [
+        5
+      ],
+      "locations": [
+        {
+          "page": 5,
+          "rect": [
+            227.0,
+            134.85,
+            278.03,
+            147.22
+          ]
+        }
+      ],
+      "reason": "Respondent SSN; repeats from section 2."
+    },
+    {
+      "id": "R034",
+      "text": "5 Windlass Court, Quillon Ridge, ME 00030",
+      "category": "address",
+      "pages": [
+        5
+      ],
+      "locations": [
+        {
+          "page": 5,
+          "rect": [
+            337.0,
+            134.85,
+            510.57,
+            147.22
+          ]
+        }
+      ],
+      "reason": "Home address of a natural person."
+    },
+    {
+      "id": "R035",
+      "text": "Lucinda Marchetti-Ross",
+      "category": "name",
+      "pages": [
+        5
+      ],
+      "locations": [
+        {
+          "page": 5,
+          "rect": [
+            57.0,
+            152.1,
+            151.53,
+            164.47
+          ]
+        }
+      ],
+      "reason": "Witness identifier."
+    },
+    {
+      "id": "R036",
+      "text": "000-90-2266",
+      "category": "ssn",
+      "pages": [
+        5
+      ],
+      "locations": [
+        {
+          "page": 5,
+          "rect": [
+            227.0,
+            152.1,
+            278.03,
+            164.47
+          ]
+        }
+      ],
+      "reason": "Witness identifier. SSN."
+    },
+    {
+      "id": "R037",
+      "text": "880 Bramblewood Drive, Unit 12, Eddington Vale, ME 00031",
+      "category": "address",
+      "pages": [
+        5
+      ],
+      "locations": [
+        {
+          "page": 5,
+          "rect": [
+            337.0,
+            152.1,
+            551.09,
+            164.47
+          ]
+        },
+        {
+          "page": 5,
+          "rect": [
+            337.0,
+            163.35,
+            362.02,
+            175.72
+          ]
+        }
+      ],
+      "reason": "Witness identifier. Home address."
+    }
+  ],
+  "retained": [
+    {
+      "id": "K001",
+      "text": "4100 Placeholder Parkway, Quillon Ridge, ME 00030",
+      "category": "address",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            54.0,
+            96.5,
+            254.31,
+            108.18
+          ]
+        }
+      ],
+      "reason": "Company details are kept."
+    },
+    {
+      "id": "K002",
+      "text": "(555) 555-0100",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            308.01,
+            96.5,
+            366.13,
+            108.18
+          ]
+        }
+      ],
+      "reason": "Company details are kept."
+    },
+    {
+      "id": "K003",
+      "text": "hr-intake@quillonridge.example",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            377.79,
+            96.5,
+            497.43,
+            108.18
+          ]
+        }
+      ],
+      "reason": "Company details are kept."
+    },
+    {
+      "id": "K004",
+      "text": "Gideon Farraday-Pike",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            177.0,
+            195.6,
+            265.03,
+            207.97
+          ]
+        }
+      ],
+      "reason": "Respondent: kept under the policy."
+    },
+    {
+      "id": "K005",
+      "text": "Taylor Osei",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            177.0,
+            247.35,
+            223.01,
+            259.72
+          ]
+        }
+      ],
+      "reason": "Investigator: kept under the policy."
+    },
+    {
+      "id": "K006",
+      "text": "(555) 555-0190",
+      "category": "phone",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            367.0,
+            247.35,
+            428.53,
+            259.72
+          ]
+        }
+      ],
+      "reason": "Investigator: kept under the policy."
+    },
+    {
+      "id": "K007",
+      "text": "t.osei@quillonridge.example",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            367.0,
+            258.6,
+            480.17,
+            270.97
+          ]
+        }
+      ],
+      "reason": "Investigator: kept under the policy."
+    },
+    {
+      "id": "K008",
+      "text": "Gideon Farraday-Pike",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            210.61,
+            318.2,
+            303.63,
+            332.21
+          ]
+        }
+      ],
+      "reason": "Respondent: kept under the policy."
+    },
+    {
+      "id": "K009",
+      "text": "hr-intake@quillonridge.example",
+      "category": "email",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            310.63,
+            349.7,
+            447.74,
+            363.71
+          ]
+        }
+      ],
+      "reason": "Company details are kept."
+    },
+    {
+      "id": "K010",
+      "text": "Taylor Osei",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            106.21,
+            365.45,
+            156.07,
+            379.46
+          ]
+        }
+      ],
+      "reason": "Investigator: kept under the policy."
+    },
+    {
+      "id": "K011",
+      "text": "Taylor",
+      "category": "name",
+      "pages": [
+        1
+      ],
+      "locations": [
+        {
+          "page": 1,
+          "rect": [
+            163.65,
+            402.95,
+            191.64,
+            416.96
+          ]
+        }
+      ],
+      "reason": "Refers to the investigator.",
+      "contrast_group": "taylor"
+    },
+    {
+      "id": "K012",
+      "text": "Gideon Farraday-Pike",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            54.0,
+            310.05,
+            147.02,
+            324.06
+          ]
+        }
+      ],
+      "reason": "Respondent: kept under the policy."
+    },
+    {
+      "id": "K013",
+      "text": "Farraday-Pike",
+      "category": "name",
+      "pages": [
+        2
+      ],
+      "locations": [
+        {
+          "page": 2,
+          "rect": [
+            72.08,
+            379.05,
+            131.56,
+            393.06
+          ]
+        }
+      ],
+      "reason": "Respondent: kept under the policy."
+    },
+    {
+      "id": "K014",
+      "text": "Taylor",
+      "category": "name",
+      "pages": [
+        3
+      ],
+      "locations": [
+        {
+          "page": 3,
+          "rect": [
+            127.1,
+            180.1,
+            155.09,
+            194.11
+          ]
+        }
+      ],
+      "reason": "Refers to the investigator: the notes are written by and to the investigator.",
+      "contrast_group": "taylor"
+    },
+    {
+      "id": "K015",
+      "text": "Taylor Osei",
+      "category": "name",
+      "pages": [
+        4
+      ],
+      "locations": [
+        {
+          "page": 4,
+          "rect": [
+            321.42,
+            138.85,
+            371.29,
+            152.86
+          ]
+        }
+      ],
+      "reason": "Investigator: kept under the policy."
+    },
+    {
+      "id": "K016",
+      "text": "(555) 555-0190",
+      "category": "phone",
+      "pages": [
+        4
+      ],
+      "locations": [
+        {
+          "page": 4,
+          "rect": [
+            386.74,
+            138.85,
+            452.36,
+            152.86
+          ]
+        }
+      ],
+      "reason": "Investigator: kept under the policy."
+    },
+    {
+      "id": "K017",
+      "text": "t.osei@quillonridge.example",
+      "category": "email",
+      "pages": [
+        4
+      ],
+      "locations": [
+        {
+          "page": 4,
+          "rect": [
+            54.0,
+            154.6,
+            175.66,
+            168.61
+          ]
+        }
+      ],
+      "reason": "Investigator: kept under the policy."
+    },
+    {
+      "id": "K018",
+      "text": "(555) 555-0100",
+      "category": "phone",
+      "pages": [
+        4
+      ],
+      "locations": [
+        {
+          "page": 4,
+          "rect": [
+            277.74,
+            154.6,
+            343.36,
+            168.61
+          ]
+        }
+      ],
+      "reason": "Company details are kept."
+    },
+    {
+      "id": "K019",
+      "text": "Taylor Osei",
+      "category": "name",
+      "pages": [
+        4
+      ],
+      "locations": [
+        {
+          "page": 4,
+          "rect": [
+            88.71,
+            186.35,
+            138.58,
+            200.36
+          ]
+        }
+      ],
+      "reason": "Investigator: kept under the policy."
+    },
+    {
+      "id": "K020",
+      "text": "Gideon Farraday-Pike",
+      "category": "name",
+      "pages": [
+        5
+      ],
+      "locations": [
+        {
+          "page": 5,
+          "rect": [
+            57.0,
+            134.85,
+            145.03,
+            147.22
+          ]
+        }
+      ],
+      "reason": "Respondent: kept under the policy."
+    }
+  ],
+  "contrast_cases": [
+    {
+      "group": "taylor",
+      "identical_text": "Taylor",
+      "redact_ids": [
+        "R018",
+        "R023"
+      ],
+      "retain_ids": [
+        "K011",
+        "K014"
+      ],
+      "note": "The complainant (Taylor Brennagh) and the investigator (Taylor Osei) share a first name. 'Taylor' alone is redacted when it refers to the complainant and kept when it refers to the investigator."
+    }
+  ]
+}
