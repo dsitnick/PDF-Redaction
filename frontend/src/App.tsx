@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { uploadDocument, type DocumentInfo, type UploadRequest } from "./api";
+import ReviewView from "./components/ReviewView";
 import UploadForm from "./components/UploadForm";
 import "./App.css";
 
@@ -34,6 +35,21 @@ export default function App() {
     }
   };
 
+  if (doc) {
+    return (
+      <div className="app app-wide">
+        <header className="app-header">
+          <h1>Review redactions</h1>
+          <div className="header-actions">
+            <button onClick={() => setDoc(null)}>Upload another document</button>
+            <span className={`backend backend-${backend}`}>Backend: {backend}</span>
+          </div>
+        </header>
+        <ReviewView documentId={doc.id} />
+      </div>
+    );
+  }
+
   return (
     <div className="app">
       <header className="app-header">
@@ -47,12 +63,6 @@ export default function App() {
         {error && (
           <div className="error" role="alert">
             {error}
-          </div>
-        )}
-
-        {doc && (
-          <div className="panel success">
-            Uploaded <strong>{doc.filename}</strong> ({doc.page_count} {doc.page_count === 1 ? "page" : "pages"}).
           </div>
         )}
       </main>

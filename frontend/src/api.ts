@@ -71,3 +71,73 @@ export function uploadDocument(
     xhr.send(form);
   });
 }
+
+// ---------------------------------------------------------------------------
+// Review (FR-04)
+// ---------------------------------------------------------------------------
+
+/** [x0, y0, x1, y1] in PDF points, origin at the top left of the page. */
+export type Rect = [number, number, number, number];
+
+export interface PageSize {
+  width: number;
+  height: number;
+}
+
+export interface DocumentDetail extends DocumentInfo {
+  pages: PageSize[];
+}
+
+export interface Redaction {
+  id: string;
+  page: number; // 1-based
+  rects: Rect[]; // one per line of text, or one drawn box
+  text: string; // filled in by the server when empty
+  category: string;
+  reason: string;
+  source: "scan" | "user";
+  status: "proposed" | "approved";
+}
+
+export interface ScanStatus {
+  status: "scanning" | "done" | "failed";
+  error?: string;
+  progress?: { step: string; done: number; total: number }; // while scanning
+}
+
+async function request<T>(url: string, init?: RequestInit): Promise<T> {
+  let res: Response;
+  try {
+    res = await fetch(url, init);
+  } catch {
+    throw new ApiError("Could not reach the server. Is the backend running?");
+  }
+  const body = await res.text();
+  if (!res.ok) {
+    let message = `Request failed with status ${res.status}.`;
+    try {
+      const parsed = JSON.parse(body);
+      if (typeof parsed?.detail === "string") message = parsed.detail;
+    } catch {
+      // Keep the generic message.
+    }
+    throw new ApiError(message);
+  }
+  return JSON.parse(body) as T;
+}
+
+export const getDocument = (id: string) => request<DocumentDetail>(`/api/documents/${id}`);
+
+export const getScanStatus = (id: string) => request<ScanStatus>(`/api/documents/${id}/scan`);
+
+export const getRedactions = (id: string) => request<Redaction[]>(`/api/documents/${id}/redactions`);
+
+/** Replaces the document's whole redaction list and returns it as the server stored it. */
+export const saveRedactions = (id: string, redactions: Redaction[]) =>
+  request<Redaction[]>(`/api/documents/${id}/redactions`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(redactions),
+  });
+
+export const pageImageUrl = (id: string, page: number) => `/api/documents/${id}/pages/${page}/image`;
