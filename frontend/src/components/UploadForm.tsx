@@ -28,12 +28,11 @@ export default function UploadForm({ busy, progress, onSubmit }: Props) {
   const toggleCategory = (id: Category) =>
     setCategories((prev) => (prev.includes(id) ? prev.filter((c) => c !== id) : [...prev, id]));
 
-  const hasGuidance = instructions.trim() !== "" || categories.length > 0;
-  const canSubmit = !busy && file !== null && hasGuidance;
+  const canSubmit = !busy && file !== null;
 
   const submit = (e: FormEvent) => {
     e.preventDefault();
-    if (file && hasGuidance) onSubmit({ file, instructions: instructions.trim(), categories });
+    if (file) onSubmit({ file, instructions: instructions.trim(), categories });
   };
 
   return (
@@ -65,7 +64,6 @@ export default function UploadForm({ busy, progress, onSubmit }: Props) {
           onChange={(e) => setInstructions(e.target.value)}
         />
       </label>
-      {!hasGuidance && <p className="field-error">Select at least one category or write instructions.</p>}
 
       {busy && progress !== null && (
         <div className="upload-progress">

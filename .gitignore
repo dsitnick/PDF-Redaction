@@ -15,3 +15,6 @@ dist/
 .env.*
 .vscode/
 .idea/
+
+# Uploaded documents (sensitive)
+backend/data/
