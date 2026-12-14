@@ -291,3 +291,71 @@ button:disabled {
   width: 100%;
   margin-bottom: 12px;
 }
+
+/* ---------- Finish panel ---------- */
+
+.finish {
+  border-top: 1px solid #30363d;
+  margin-top: 16px;
+  padding-top: 4px;
+}
+.finish h3 {
+  font-size: 1rem;
+  margin: 8px 0;
+}
+.small {
+  font-size: 0.85rem;
+}
+a {
+  color: #58a6ff;
+}
+a.button {
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+}
+a.button.primary {
+  background: #1f6feb;
+  color: #fff;
+}
+.confirm p {
+  margin: 0 0 8px;
+}
+.result {
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin: 8px 0;
+}
+.result p {
+  margin: 0 0 8px;
+}
+.result-ok {
+  background: #12261e;
+  border: 1px solid #2ea043;
+}
+.result-fail {
+  background: #2d1214;
+  border: 1px solid #f85149;
+}
+.issues {
+  margin: 0 0 8px;
+  padding-left: 18px;
+}
+.issues li {
+  margin-bottom: 4px;
+  word-break: break-word;
+}
+.warnings {
+  margin-top: 8px;
+}
+.warnings summary {
+  cursor: pointer;
+  color: #d29922;
+}
+.issues li.clickable {
+  cursor: pointer;
+}
+.issues li.clickable:hover strong {
+  text-decoration: underline;
+}

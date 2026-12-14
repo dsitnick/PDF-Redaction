@@ -10,6 +10,7 @@ import {
   type Redaction,
   type ScanStatus,
 } from "../api";
+import FinishPanel from "./FinishPanel";
 import PageView, { type Selection } from "./PageView";
 
 interface Props {
@@ -34,6 +35,8 @@ export default function ReviewView({ documentId }: Props) {
   const [selected, setSelected] = useState<Selection | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [save, setSave] = useState<SaveState>({ kind: "idle" });
+  const [revision, setRevision] = useState(0); // counts edits, so the finish panel knows its result is stale
+  const [applying, setApplying] = useState(false); // edits are locked while the server redacts
 
   // Load the document, wait for the scan to finish, then load its redactions.
   useEffect(() => {
@@ -95,7 +98,8 @@ export default function ReviewView({ documentId }: Props) {
   };
 
   const update = (change: (list: Redaction[]) => Redaction[]) => {
-    if (!current.current) return;
+    if (!current.current || applying) return;
+    setRevision((r) => r + 1);
     const next = change(current.current);
     setRedactions(next);
     version.current += 1;
@@ -238,6 +242,18 @@ export default function ReviewView({ documentId }: Props) {
                 </li>
               ))}
             </ul>
+
+            <FinishPanel
+              documentId={documentId}
+              redactions={redactions}
+              revision={revision}
+              canApply={scan.status !== "scanning" && save.kind !== "saving" && save.kind !== "error"}
+              onApplyingChange={setApplying}
+              onShowRedaction={(id) => {
+                const r = redactions.find((x) => x.id === id);
+                if (r) focus(r);
+              }}
+            />
 
             <p className={`save-state${save.kind === "error" ? " field-error" : " muted"}`}>
               {save.kind === "saving" && "Saving…"}

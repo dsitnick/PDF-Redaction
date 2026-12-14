@@ -141,3 +141,36 @@ export const saveRedactions = (id: string, redactions: Redaction[]) =>
   });
 
 export const pageImageUrl = (id: string, page: number) => `/api/documents/${id}/pages/${page}/image`;
+
+// ---------------------------------------------------------------------------
+// Permanent redaction and verification (FR-05, FR-06)
+// ---------------------------------------------------------------------------
+
+export interface VerificationIssue {
+  id?: string; // the redaction this is about, when it is tied to a box
+  page: number; // 0 when not tied to a page (metadata, elsewhere in the document)
+  text: string;
+  problem: string;
+}
+
+export interface ApplyStatus {
+  status: "none" | "applying" | "done" | "failed";
+  progress?: { step: string; done: number; total: number };
+  error?: string;
+  verification?: {
+    passed: boolean;
+    checked: number;
+    failures: VerificationIssue[];
+    warnings: VerificationIssue[];
+  };
+}
+
+export const startApply = (id: string) => request<ApplyStatus>(`/api/documents/${id}/apply`, { method: "POST" });
+
+export const getApplyStatus = (id: string) => request<ApplyStatus>(`/api/documents/${id}/apply`);
+
+/** Copy with /Redact annotations for every current box; nothing removed. */
+export const annotatedPdfUrl = (id: string) => `/api/documents/${id}/annotated.pdf`;
+
+/** Final PDF; the server only serves it after verification passed. */
+export const redactedPdfUrl = (id: string) => `/api/documents/${id}/redacted.pdf`;

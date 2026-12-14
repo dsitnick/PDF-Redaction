@@ -9,8 +9,10 @@ from typing import Annotated, Literal
 
 import pymupdf
 from fastapi import BackgroundTasks, FastAPI, File, Form, HTTPException, Response, UploadFile
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
+from . import redactor
 from .llm import OllamaClient
 from .scanner import scan_document
 
@@ -19,7 +21,7 @@ logger = logging.getLogger(__name__)
 # Each upload gets its own folder: data/<id>/original.pdf and data/<id>/meta.json.
 # The original is written once and never modified (FR-01).
 DATA_DIR = Path(os.environ.get("SWINGTECH_DATA_DIR", Path(__file__).resolve().parent.parent / "data"))
-MAX_UPLOAD_BYTES = 200 * 1024 * 1024
+MAX_UPLOAD_BYTES = 10 * 1024 * 1024 * 1024
 
 # The LLM scan is off for now: uploads behave as if it found nothing.
 # Set SWINGTECH_LLM_SCAN=1 to turn it back on (needs Ollama running).
@@ -31,14 +33,15 @@ PAGE_IMAGE_DPI = 144
 
 
 def fail_interrupted_scans() -> None:
-    """A scan runs inside the server process, so a restart stops it. Mark those
-    scans as failed instead of leaving them "scanning" forever."""
-    for path in DATA_DIR.glob("*/scan.json"):
-        try:
-            if json.loads(path.read_text()).get("status") == "scanning":
-                write_scan(path.parent, {"status": "failed", "error": "The scan was interrupted because the backend restarted."})
-        except (OSError, json.JSONDecodeError):
-            logger.warning("Could not read %s", path)
+    """Scans and redaction runs happen inside the server process, so a restart stops them.
+    Mark those as failed instead of leaving them running forever."""
+    for name, running in (("scan.json", "scanning"), ("apply.json", "applying")):
+        for path in DATA_DIR.glob(f"*/{name}"):
+            try:
+                if json.loads(path.read_text()).get("status") == running:
+                    write_json(path, {"status": "failed", "error": "This was interrupted because the backend restarted."})
+            except (OSError, json.JSONDecodeError):
+                logger.warning("Could not read %s", path)
 
 
 @asynccontextmanager
@@ -121,11 +124,15 @@ def upload_document(
     return DocumentInfo(id=doc_id, filename=filename, page_count=page_count)
 
 
+def write_json(path: Path, data: object) -> None:
+    # Temp file and rename: the UI polls status files while they are being updated.
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(json.dumps(data, indent=2))
+    tmp.replace(path)
+
+
 def write_scan(folder: Path, result: dict) -> None:
-    # Temp file and rename: the UI polls this file while the scan updates it.
-    tmp = folder / "scan.json.tmp"
-    tmp.write_text(json.dumps(result, indent=2))
-    tmp.replace(folder / "scan.json")
+    write_json(folder / "scan.json", result)
 
 
 class ScanAbandoned(Exception):
@@ -224,10 +231,7 @@ class Redaction(BaseModel):
 
 
 def write_redactions(folder: Path, redactions: list[Redaction]) -> None:
-    # Write to a temp file and rename, so a crash never leaves a half-written list.
-    tmp = folder / "redactions.json.tmp"
-    tmp.write_text(json.dumps([r.model_dump() for r in redactions], indent=2))
-    tmp.replace(folder / "redactions.json")
+    write_json(folder / "redactions.json", [r.model_dump() for r in redactions])
 
 
 def read_redactions(folder: Path) -> list[Redaction]:
@@ -272,6 +276,8 @@ def put_redactions(doc_id: str, redactions: list[Redaction]) -> list[Redaction]:
     text gets the text found under its rects, so the list always shows what a box covers.
     """
     folder = document_folder(doc_id)
+    if read_apply(folder).get("status") == "applying":
+        raise HTTPException(409, "Wait for the redaction to finish before making changes.")
     if len({r.id for r in redactions}) != len(redactions):
         raise HTTPException(422, "Redaction ids must be unique.")
 
@@ -294,4 +300,88 @@ def put_redactions(doc_id: str, redactions: list[Redaction]) -> list[Redaction]:
             cleaned.append(r.model_copy(update={"rects": rects, "text": text}))
 
     write_redactions(folder, cleaned)
+    # Any earlier redacted PDF no longer matches the list.
+    (folder / "apply.json").unlink(missing_ok=True)
+    (folder / "final.pdf").unlink(missing_ok=True)
     return cleaned
+
+
+
+# ---------------------------------------------------------------------------
+# Annotated copy, permanent redaction and verification (FR-03, FR-05, FR-06)
+# ---------------------------------------------------------------------------
+
+
+def read_apply(folder: Path) -> dict:
+    path = folder / "apply.json"
+    if not path.is_file():
+        return {"status": "none"}
+    return json.loads(path.read_text())
+
+
+def download_name(folder: Path, suffix: str) -> str:
+    stem = Path(json.loads((folder / "meta.json").read_text())["filename"]).stem
+    return f"{stem}-{suffix}.pdf"
+
+
+@app.get("/api/documents/{doc_id}/annotated.pdf")
+def get_annotated(doc_id: str) -> FileResponse:
+    """A copy of the original with a /Redact annotation for every current redaction,
+    approved or not. The content underneath is untouched (FR-03)."""
+    folder = document_folder(doc_id)
+    redactor.annotate(folder / "original.pdf", folder / "annotated.pdf", read_redactions(folder))
+    return FileResponse(folder / "annotated.pdf", media_type="application/pdf", filename=download_name(folder, "annotated"))
+
+
+@app.post("/api/documents/{doc_id}/apply", status_code=202)
+def start_apply(doc_id: str, background_tasks: BackgroundTasks) -> dict:
+    """Starts permanently removing the approved redactions. Poll GET .../apply for progress."""
+    folder = document_folder(doc_id)
+    if read_apply(folder).get("status") == "applying":
+        raise HTTPException(409, "Redaction is already running.")
+    approved = [r for r in read_redactions(folder) if r.status == "approved"]
+    if not approved:
+        raise HTTPException(422, "Approve at least one redaction first.")
+    status = {"status": "applying", "progress": {"step": "Starting", "done": 0, "total": 1}}
+    write_json(folder / "apply.json", status)
+    (folder / "final.pdf").unlink(missing_ok=True)
+    background_tasks.add_task(run_apply, folder, approved)
+    return status
+
+
+def run_apply(folder: Path, approved: list[Redaction]) -> None:
+    def progress(step: str, done: int, total: int) -> None:
+        write_json(folder / "apply.json", {"status": "applying", "progress": {"step": step, "done": done, "total": total}})
+
+    final = folder / "final.pdf"
+    try:
+        redactor.apply(folder / "original.pdf", final, approved, progress)
+        result = redactor.verify(final, approved, progress)
+    except Exception as exc:
+        logger.exception("Redaction failed for %s", folder.name)
+        final.unlink(missing_ok=True)
+        write_json(folder / "apply.json", {"status": "failed", "error": f"Redaction failed: {exc}"})
+        return
+
+    if not result.passed:
+        # Never offer a file that failed verification (FR-06).
+        final.unlink(missing_ok=True)
+        logger.warning("Verification failed for %s: %d problem(s)", folder.name, len(result.failures))
+    write_json(folder / "apply.json", {"status": "done", "verification": asdict(result)})
+
+
+@app.get("/api/documents/{doc_id}/apply")
+def get_apply(doc_id: str) -> dict:
+    """Status of the last redaction run: none, applying, done (with verification) or failed."""
+    return read_apply(document_folder(doc_id))
+
+
+@app.get("/api/documents/{doc_id}/redacted.pdf")
+def get_redacted(doc_id: str) -> FileResponse:
+    """The permanently redacted PDF, only once it has passed verification."""
+    folder = document_folder(doc_id)
+    status = read_apply(folder)
+    final = folder / "final.pdf"
+    if status.get("status") != "done" or not status["verification"]["passed"] or not final.is_file():
+        raise HTTPException(409, "There is no verified redacted PDF for the current redactions.")
+    return FileResponse(final, media_type="application/pdf", filename=download_name(folder, "redacted"))

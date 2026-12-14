@@ -1,4 +1,5 @@
 fastapi==0.168.1
 uvicorn==0.57.0
 python-multipart==0.0.34
-pymupdf==2.2
+# 2.0-2.2 shift the rest of a line left after redacting text in it; 1.28.2 does not.
+pymupdf==1.28.2
