@@ -1,1 +1,17 @@
 .DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment and editor files
+.env
+.env.*
+.vscode/
+.idea/
