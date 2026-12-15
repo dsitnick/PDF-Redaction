@@ -1,4 +1,4 @@
-# Swingtech Exercise: PDF Redaction
+# PDF Redaction
 
 Locally hosted web app that finds sensitive information in a PDF, lets you review the proposed redactions in the browser, and produces a permanently redacted, verified copy.
 
@@ -34,7 +34,7 @@ Press Ctrl+C to stop both servers.
 The LLM scan is off by default. To turn it on, start Ollama, then:
 
 ```bash
-export SWINGTECH_LLM_SCAN=1
+export REDACT_LLM_SCAN=1
 export OLLAMA_MODEL=llama3.1     # any model you have pulled
 python run.py
 ```
@@ -70,11 +70,11 @@ On a CPU, expect roughly 20 to 40 seconds per page per pass.
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `SWINGTECH_LLM_SCAN` | off | `1` runs the automatic scan after each upload |
+| `REDACT_LLM_SCAN` | off | `1` runs the automatic scan after each upload |
 | `OLLAMA_MODEL` | `llama3.1` | Ollama model used by the scan |
 | `OLLAMA_HOST` | `http://127.0.0.1:11434` | Where Ollama is running |
 | `OLLAMA_TIMEOUT` | `600` | Seconds to wait for one model call |
-| `SWINGTECH_DATA_DIR` | `backend/data` | Where uploads and results are stored |
+| `REDACT_DATA_DIR` | `backend/data` | Where uploads and results are stored |
 
 ## Using the app
 

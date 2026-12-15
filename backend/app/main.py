@@ -20,12 +20,12 @@ logger = logging.getLogger(__name__)
 
 # Each upload gets its own folder: data/<id>/original.pdf and data/<id>/meta.json.
 # The original is written once and never modified (FR-01).
-DATA_DIR = Path(os.environ.get("SWINGTECH_DATA_DIR", Path(__file__).resolve().parent.parent / "data"))
+DATA_DIR = Path(os.environ.get("REDACT_DATA_DIR", Path(__file__).resolve().parent.parent / "data"))
 MAX_UPLOAD_BYTES = 10 * 1024 * 1024 * 1024
 
 # The LLM scan is off for now: uploads behave as if it found nothing.
-# Set SWINGTECH_LLM_SCAN=1 to turn it back on (needs Ollama running).
-LLM_SCAN_ENABLED = os.environ.get("SWINGTECH_LLM_SCAN") == "1"
+# Set REDACT_LLM_SCAN=1 to turn it back on (needs Ollama running).
+LLM_SCAN_ENABLED = os.environ.get("REDACT_LLM_SCAN") == "1"
 
 # Page images are rendered at 2x (144 dpi) so they stay sharp on high-DPI screens.
 PAGE_IMAGE_DPI = 144
@@ -50,7 +50,7 @@ async def lifespan(_app: FastAPI):
     yield
 
 
-app = FastAPI(title="Swingtech Exercise API", lifespan=lifespan)
+app = FastAPI(title="PDF Redaction API", lifespan=lifespan)
 
 Category = Literal["names", "addresses", "ssn", "emails", "phones"]
 
