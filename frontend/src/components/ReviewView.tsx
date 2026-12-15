@@ -200,7 +200,7 @@ export default function ReviewView({ documentId }: Props) {
           </div>
         )}
         {scan.status === "failed" && (
-          <p className="field-error">The automatic scan failed: {scan.error}. You can still add redactions by hand.</p>
+          <p className="field-error">The automatic scan failed: {scan.error?.replace(/\.$/, "")}. You can still add redactions by hand.</p>
         )}
 
         {redactions && (

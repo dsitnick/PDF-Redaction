@@ -39,13 +39,18 @@ def _by_page(redactions: Iterable[RedactionLike]) -> dict[int, list[RedactionLik
 
 def annotate(original: Path, output: Path, redactions: Iterable[RedactionLike]) -> None:
     """Saves a copy of the original with one /Redact annotation per rect.
-    Opening it in Acrobat or similar shows the proposed redactions; nothing is removed."""
+    Opening it in Acrobat or similar shows the proposed redactions; nothing is removed.
+
+    The marks are red outlines with no fill colour: some viewers (macOS Preview) paint a
+    fill straight away, which would make this copy look redacted when it is not."""
     with pymupdf.open(original) as doc:
         for page_number, items in _by_page(redactions).items():
             page = doc[page_number - 1]
             for r in items:
                 for rect in r.rects:
-                    page.add_redact_annot(pymupdf.Rect(rect), fill=(0, 0, 0))
+                    annot = page.add_redact_annot(pymupdf.Rect(rect), fill=None)
+                    annot.set_colors(stroke=(1, 0, 0))
+                    annot.update()
         doc.save(output, garbage=1, deflate=True)
 
 
