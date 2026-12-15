@@ -16,6 +16,8 @@
 
 # Architecture
 
+![Architecture diagram](<docs/Architecture Diagram.png>)
+
 - Frontend upload sends out the PDF to the backend, along with redaction toggles, additional redaction instructions (through text)
 - On the backend, the file gets sent over to the processor. For now, it runs one job at a time in the background of the server. This will be expanded to include a proper job queue and worker pool
 - The processor uses PyMuPDF for reading operations. PyMuPDF is also what applies the redactions, so swapping it out would mean replacing that part too. It's pinned to 1.28.2 due to a text overflow bug
