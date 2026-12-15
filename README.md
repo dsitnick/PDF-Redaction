@@ -14,13 +14,17 @@ Locally hosted web app that finds sensitive information in a PDF, lets you revie
 
 ## Run
 
-From the repository root:
+From the repository root, with Ollama running and a model pulled (see [Setting up Ollama](#setting-up-ollama)):
 
 ```bash
+export REDACT_LLM_SCAN=1
+export OLLAMA_MODEL=llama3.1     # any model you have pulled
 python run.py
 ```
 
-On macOS/Linux this may be `python3 run.py`.
+On macOS/Linux this may be `python3 run.py`. On Windows, use `set` instead of `export`.
+
+**The automatic scan is off unless `REDACT_LLM_SCAN=1` is set.** Without it (or without Ollama), `python run.py` on its own still runs the full app, but uploads start with no proposed redactions and you draw boxes by hand.
 
 The first run creates `backend/.venv` and installs all dependencies. Then it starts:
 
@@ -29,17 +33,7 @@ The first run creates `backend/.venv` and installs all dependencies. Then it sta
 
 Press Ctrl+C to stop both servers.
 
-## Turning on the automatic scan
-
-The LLM scan is off by default. To turn it on, start Ollama, then:
-
-```bash
-export REDACT_LLM_SCAN=1
-export OLLAMA_MODEL=llama3.1     # any model you have pulled
-python run.py
-```
-
-Setting up Ollama:
+## Setting up Ollama
 
 ```bash
 ollama pull llama3.1
